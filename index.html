@@ -1,0 +1,33 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="index.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <div id="input-section">
+            <h2>Metric/Imperial Unit Conversion</h2>
+            <input type="text" id='value-in'></input>
+            <div>
+                <button id='convert-btn'>Convert</button>
+                <button id='unit-btn'>Imperial</button>
+            </div>
+        </div>
+        <div id="display-section">
+            <div class='display-tab'>
+                <h4>Length (Meter/Feet)</h4>
+                <p id='length-el'></p>
+            </div>
+            <div class='display-tab'>
+                <h4>Volume (Liters/Gallons)</h4>
+                <p id='volume-el'></p>
+            </div>
+            <div class='display-tab'>
+                <h4>Mass (Kilograms/Pounds)</h4>
+                <p id='mass-el'></p>
+            </div>
+        </div>
+        <script src="index.js"></script>
+    </body>
+</html>

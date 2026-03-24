@@ -1,0 +1,76 @@
+/*
+Pallette
+WHITE: #FFFFFF
+INDIGO: #6943FF
+VIOLET: #B295FF
+BLACK: #3D3D3D
+DARK GRAY: #1F2937
+MEDIUM GRAY: #273549
+FADED VIOLET: #CCC1FF
+*/
+
+body {
+    margin: 0;
+    font-family: "Inter", sans-serif;
+}
+#input-section{
+    display: flex;
+    height: 285px;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: #6943FF;
+
+}
+h2{
+    color: #FFFFFF;
+    --text-shadow: 0px 4px 4px #3D3D3D;
+    font-size: 38px;
+}
+h4{
+    font-size: 20px;
+    color: #CCC1FF;
+    font-weight: normal;
+}
+p{
+    color: #FFFFFF;
+    font-size: 14px;
+}
+#value-in{
+    color: #FFFFFF;
+    background-color: #6943FF;
+    font-weight: 800;
+    font-size: 58px;
+    height: 83px;
+    width: 117px;
+    text-align: center;
+    border: 2px solid #B295FF;
+    border-radius: 4px;
+}
+button{
+    font-size: 16px;
+    font-weight: bold;
+    height: 42px;
+    width: 117px;
+    color: #3D3D3D;
+    background-color: #FFFFFF;
+    border: 1px solid #B295FF;
+    border-radius: 4px;
+    margin: 20px 0px 30px 0px
+}
+#display-section{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: #1F2937;
+    padding: 20px;
+}
+.display-tab{
+    background-color: #273549;
+    height: 108px;
+    width: 500px;
+    margin: 10px auto;
+    text-align: center;
+    border-radius: 4px 4px 0px 0px;
+}
